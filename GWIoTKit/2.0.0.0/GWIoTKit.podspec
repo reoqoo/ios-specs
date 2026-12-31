@@ -51,6 +51,7 @@ Pod::Spec.new do |s|
     s.dependency 'Realm', '~> 20.0.3' # 数据库
     s.dependency 'RealmSwift', '~> 20.0.3' # 数据库
     s.dependency 'MMKV', '~> 2.2.4'
+    s.dependency 'DeviceKit', '~> 5.10'
 
     s.subspec 'Core' do |ss|
         # 静态库统一用 xcframework 引入：由 CocoaPods 按 SupportedPlatform /
