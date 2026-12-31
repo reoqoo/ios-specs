@@ -9,7 +9,7 @@ Pod::Spec.new do |s|
     s.source           = {
         :http => "https://nexus-repo1.gwell.cc/repository/ios/GWIoTKit/Frameworks-#{s.version}.zip",
         :type => 'zip',
-        :sha256 => 'e210da2f992b8a9fb4496de2fe139edb2e7a39d253dc03a348e4198f40ab6285'
+        :sha256 => '62ee35a3fd024d17339f9493142cf9a174852e686ee4cd360148a44f268e45c9'
     }
     s.ios.deployment_target = '15.0'
     s.static_framework = true
@@ -21,7 +21,7 @@ Pod::Spec.new do |s|
     s.frameworks = 'CoreAudio', 'AudioToolbox', 'VideoToolbox', 'CoreBluetooth', 'Combine'
 
     # 2.0+ 拆分后独立依赖 GWIoTApi（含 Umbrella XCFramework 与 Compose 资源）
-    s.dependency 'GWIoTApi', '= 2.0.0.0-OEM'
+    s.dependency 'GWIoTApi', '= 2.0.0.11-OEM'
 
     s.dependency 'SDWebImage', '~> 5.18.12'
     s.dependency 'lottie-ios', '~> 4.5.2'
